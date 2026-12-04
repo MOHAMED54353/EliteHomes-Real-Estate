@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <title>EliteHomes</title>
+</head>
+
+<body>
+
+    <header class="" id="header">
+        <nav class="navbar navbar-expand-lg bg-body" id="nav">
+            <div class="container-fluid px-5">
+
+                <a class="navbar-brand fs-4 fw-bold lh-lg ps-3" href="#">EliteHomes</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse align-items-center justify-content-end px-3"
+                    id="navbarSupportedContent">
+                    <ul class="navbar-nav gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bold" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Properties
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Testimonials</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">FAQ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h1>
+                        Find Your Dream Home
+                    </h1>
+
+                    <p style="max-width: 700px;" class="text-center fs-5 py-4">
+                        Discover exceptional properties in prime locations. From modern condos to luxury estates, we
+                        help you find the perfect place to call home.
+                    </p>
+
+                    <form style="max-width: 850px;" class="bg-white text-black p-4 rounded-4 w-100">
+                        <div class="row g-3 mb-4">
+                            <div class="col-lg-6">
+                                <label class="form-label d-block text-center ">Location</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-white">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </span>
+                                    <input type="text" class="form-control py-2"
+                                        placeholder="Enter city, neighborhood, or ZIP code">
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label class="form-label d-block text-center">Property Type</label>
+                                <select class="form-select">
+                                    <option selected>All Types</option>
+                                    <option>House</option>
+                                    <option>Apartment</option>
+                                    <option>Condo</option>
+                                    <option>TownHouse</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label class="form-label d-block text-center">Price Range</label>
+                                <select class="form-select">
+                                    <option selected>Any Price</option>
+                                    <option>$0 - $500k</option>
+                                    <option>$500k - $1m</option>
+                                    <option>$1m - 2m</option>
+                                    <option>$2m+</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-lg-3 col-md-6">
+                                <label class="form-label d-block text-center">Bedrooms</label>
+                                <select class="form-select">
+                                    <option selected>Any</option>
+                                    <option>1+</option>
+                                    <option>2+</option>
+                                    <option>3+</option>
+                                    <option>4+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label class="form-label d-block text-center">Bathrooms</label>
+                                <select class="form-select">
+                                    <option selected>Any</option>
+                                    <option>1+</option>
+                                    <option>2+</option>
+                                    <option>3+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label class="form-label d-block text-center">Min Sq Ft</label>
+                                <input type="number" class="form-control" placeholder="1,000">
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label class="form-label d-block text-center">Max Sq Ft</label>
+                                <input type="number" class="form-control" placeholder="5,000">
+                            </div>
+
+                        </div>
+
+                        <button style="background-color: var(--primary-color);" type="submit"
+                            class="btn w-100 text-white fw-bold py-3">
+                            <i class="fa-solid fa-magnifying-glass me-2"></i>
+                            Search Properties
+                        </button>
+                    </form>
+
+                    <div class="d-flex justify-content-between gap-5 py-5">
+                        <div class="text-center px-3">
+                            <span class="fs-2 fw-bold">15,000+</span>
+                            <p style="color: #ddd6ff;" class="text-center ">Active Listings</p>
+                        </div>
+                        <div class="text-center px-3">
+                            <span class="fs-2 fw-bold">98%</span>
+                            <p style="color: #ddd6ff;" class="text-center ">Client Satisfaction</p>
+                        </div>
+                        <div class="text-center px-3">
+                            <span class="fs-2 fw-bold">500+</span>
+                            <p style="color: #ddd6ff;" class="text-center ">Expert Agents</p>
+                        </div>
+                        <div class="text-center px-3">
+                            <span class="fs-2 fw-bold">25</span>
+                            <p style="color: #ddd6ff;" class="text-center ">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="Properties">
+            <div class="container-fluid">
+                <header
+                    class="header d-flex flex-column align-items-center justify-content-center gap-4 text-black py-5 text-center">
+                    <span class="rounded-pill text-uppercase">
+                        Premium Collection
+                    </span>
+                    <h5>
+                        Featured Properties
+                    </h5>
+                    <p style="max-width: 650px; color: #4a5565;" class="fs-5">
+                        Discover our handpicked selection of premium properties in the most desirable locations
+                    </p>
+                </header>
+
+
+                <div class="wrraper container-fluid px-lg-5 pb-5">
+                    <div class="row g-4">
+                        <!-- card 1 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div style="max-height: ;"
+                                class="card border-0 rounded-4 overflow-hidden shadow property-card">
+
+                                <div class="position-relative overflow-hidden">
+                                    <img style="height: 270px; object-fit: cover;" src="/imgs/cards/card1.png"
+                                        class="card-img rounded-0 card-img-fixed" alt="Modern Luxury Estate">
+
+                                    <span
+                                        class="badge rounded-pill bg-primary  px-3 py-2 position-absolute top-0 start-0 m-3">
+                                        Featured
+                                    </span>
+
+                                    <button style="width: 40px;height: 40px;"
+                                        class="btn btn-light rounded-circle position-absolute top-0 end-0 m-3 d-flex align-items-center justify-content-center fav-btn"
+                                        aria-label="Add to favorites">
+                                        <i class="fa-solid fa-heart"></i>
+                                    </button>
+
+                                    <span
+                                        class="badge rounded-pill bg-dark bg-opacity-75 fw-medium px-3 py-2 position-absolute bottom-0 start-0 m-3">
+                                        <i class="fa-solid fa-camera me-1"></i> 24 Photos
+                                    </span>
+                                </div>
+
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <h5 style="color: var(--primary-color);" class="card-price fw-bold fs-3">
+                                            $2,850,000</h5>
+                                        <p style="font-size: 14px;" class="text-secondary">Price per sq ft: $425</p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-2 text-secondary mb-3">
+                                        <span>4 beds</span>
+                                        <span>•</span>
+                                        <span>3.5 baths</span>
+                                        <span>•</span>
+                                        <span>6,720 sqft</span>
+                                    </div>
+
+                                    <h6 class=" fw-medium mb-2">Modern Luxury Estate</h6>
+                                    <p class="card-text text-secondary mb-4">1234 Beverly Hills Drive, Beverly
+                                        Hills, CA 90210</p>
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <img style="width: 40px;height: 40px;" src="/imgs/avatar/avatar-1.jpg"
+                                                class="rounded-circle object-fit-cover" width="46" height="46"
+                                                alt="John Mitchell">
+                                            <span style="14px" class="text-secondary">John Mitchell</span>
+                                        </div>
+                                        <a href="#" style="font-size: 14px;"
+                                            class="btn btn-tour rounded-3 px-3 py-2">Schedule Tour</a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div style="max-height: ;"
+                                class="card border-0 rounded-4 overflow-hidden shadow property-card">
+
+                                <div class="position-relative overflow-hidden">
+                                    <img style="height: 270px; object-fit: cover;" src="/imgs/cards/card2.png"
+                                        class="card-img rounded-0 card-img-fixed" alt="Modern Luxury Estate">
+
+                                    <span
+                                        class="badge rounded-pill bg-success  px-3 py-2 position-absolute top-0 start-0 m-3">
+                                        New Listing
+                                    </span>
+
+                                    <button style="width: 40px;height: 40px;"
+                                        class="btn btn-light rounded-circle position-absolute top-0 end-0 m-3 d-flex align-items-center justify-content-center fav-btn"
+                                        aria-label="Add to favorites">
+                                        <i class="fa-solid fa-heart"></i>
+                                    </button>
+
+                                    <span
+                                        class="badge rounded-pill bg-dark bg-opacity-75 fw-medium px-3 py-2 position-absolute bottom-0 start-0 m-3">
+                                        <i class="fa-solid fa-camera me-1"></i> 18 Photos
+                                    </span>
+                                </div>
+
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <h5 style="color: var(--primary-color);" class="card-price fw-bold fs-3">
+                                            $1,425,000
+                                        </h5>
+                                        <p style="font-size: 14px;" class="text-secondary">Price per sq ft: $650</p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-2 text-secondary mb-3">
+                                        <span>4 beds</span>
+                                        <span>•</span>
+                                        <span>3.5 baths</span>
+                                        <span>•</span>
+                                        <span>6,720 sqft</span>
+                                    </div>
+
+                                    <h6 class=" fw-medium mb-2">Downtown Penthouse</h6>
+                                    <p class="card-text text-secondary mb-4">
+                                        789 Metropolitan Ave, New York, NY 10001
+                                    </p>
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <img style="width: 40px;height: 40px;" src="/imgs/avatar/avatar-2.jpg"
+                                                class="rounded-circle object-fit-cover" width="46" height="46"
+                                                alt="John Mitchell">
+                                            <span style="14px" class="text-secondary">Emily Rodriguez</span>
+                                        </div>
+                                        <a href="#" style="font-size: 14px;"
+                                            class="btn btn-tour rounded-3 px-3 py-2">Schedule Tour</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- card 3 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div style="max-height: ;"
+                                class="card border-0 rounded-4 overflow-hidden shadow property-card">
+                                <div class="position-relative overflow-hidden">
+                                    <img style="height: 270px; object-fit: cover;" src="/imgs/cards/card1.png"
+                                        class="card-img rounded-0 card-img-fixed" alt="Modern Luxury Estate">
+                                    <span
+                                        class="badge rounded-pill bg-warning  px-3 py-2 position-absolute top-0 start-0 m-3">
+                                        Price Drop
+                                    </span>
+
+                                    <button style="width: 40px;height: 40px;"
+                                        class="btn btn-light rounded-circle position-absolute top-0 end-0 m-3 d-flex align-items-center justify-content-center fav-btn"
+                                        aria-label="Add to favorites">
+                                        <i class="fa-solid fa-heart"></i>
+                                    </button>
+
+                                    <span
+                                        class="badge rounded-pill bg-dark bg-opacity-75 fw-medium px-3 py-2 position-absolute bottom-0 start-0 m-3">
+                                        <i class="fa-solid fa-camera me-1"></i> 24 Photos
+                                    </span>
+                                </div>
+
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <h5 style="color: var(--primary-color);" class="card-price fw-bold fs-3">
+                                            $875,000
+                                        </h5>
+                                        <p style="font-size: 14px;" class="text-secondary text-decoration-line-through">
+                                            $925,000</p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-2 text-secondary mb-3">
+                                        <span>5 beds</span>
+                                        <span>•</span>
+                                        <span>4.5 baths</span>
+                                        <span>•</span>
+                                        <span>3,720 sqft</span>
+                                    </div>
+
+                                    <h6 class=" fw-medium mb-2">Family Suburban Home</h6>
+                                    <p class="card-text text-secondary mb-4">
+                                        456 Oak Tree Lane, Austin, TX 78701
+                                    </p>
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <img style="width: 40px;height: 40px;" src="/imgs/avatar/avatar-3.jpg"
+                                                class="rounded-circle object-fit-cover" width="46" height="46"
+                                                alt="John Mitchell">
+                                            <span style="14px" class="text-secondary">Michael Chen</span>
+                                        </div>
+                                        <a href="#" style="font-size: 14px;"
+                                            class="btn btn-tour rounded-3 px-3 py-2">Schedule Tour</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-center">
+                    <button class="btn btn-primary px-4 py-3">View All Proprites </button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container-fluid">
+                <header
+                    class="header d-flex flex-column align-items-center justify-content-center gap-4 text-black py-5 text-center">
+                    <span class="rounded-pill text-uppercase">
+                        Premium Collection
+                    </span>
+                    <h5>
+                        Featured Properties
+                    </h5>
+                    <p style="max-width: 650px; color: #4a5565;" class="fs-5">
+                        Discover our handpicked selection of premium properties in the most desirable locations
+                    </p>
+                </header>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>
