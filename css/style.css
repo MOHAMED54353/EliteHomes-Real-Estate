@@ -1,11 +1,8 @@
 body {
     font-family: Arial, sans-serif;
     color: var(--third-color);
+    overflow-x: hidden;
 }
-
-/* .container-fluid{
-    padding: 0 70px;
-} */
 
 header span {
     display: inline-flex;
@@ -28,7 +25,6 @@ header span::after {
     top: 50%;
     width: 50%;
     height: 2px;
-
 }
 
 header span::before {
@@ -44,10 +40,28 @@ header span::after {
 }
 
 header h5 {
-    font-size: 48px;
+    font-size: clamp(30px, 6vw, 48px);
     font-weight: 900;
-    line-height: 48px;
+    line-height: 1.1;
     background: linear-gradient(to right, #8618f5, #a855f7, #f59e0b);
     background-clip: text;
+    -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+
+header p {
+    font-size: clamp(16px, 2.5vw, 20px);
+    padding: 0 16px;
+}
+
+@media (max-width: 768px) {
+    header span {
+        font-size: 11px;
+        padding: 6px 14px;
+    }
+
+    header span::before,
+    header span::after {
+        display: none;
+    }
 }

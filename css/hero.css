@@ -50,3 +50,32 @@
 .btn-tour:hover {
     background-color: #dad3ff;
 }
+
+@media (max-width: 991px) {
+    #hero {
+        height: auto;
+        min-height: calc(100vh - 47px);
+        padding: 40px 0;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        line-height: 1.25;
+        text-align: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    #hero {
+        padding: 24px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    #hero .container>div>p {
+        font-size: 16px;
+        padding-top: 16px 0;
+    }
+}
