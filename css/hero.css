@@ -3,6 +3,7 @@
         linear-gradient(to right, #4d179acc, #59168bcc),
         url("/imgs/bg-hero.png") center/cover no-repeat;
     height: calc(100vh - 45px);
+    background-attachment: fixed;
 }
 
 .hero h1 {
@@ -50,6 +51,7 @@
 .btn-tour:hover {
     background-color: #dad3ff;
 }
+
 @media (max-width: 991px) {
     #hero {
         height: auto;
