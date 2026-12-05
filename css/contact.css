@@ -24,6 +24,7 @@
 .social-link {
     width: 55px;
     height: 50px;
+    text-decoration: none;
     background-color: rgba(255, 255, 255, 0.2);
     transition: all 0.4s ease;
 }
@@ -32,4 +33,22 @@
     background-color: #B45BFC;
     color: #7008e7;
     transform: scale(1.2);
+}
+
+.form-control::placeholder {
+    color: #99a1af;
+}
+
+textarea.form-control::placeholder {
+    color: #99a1af;
+}
+
+
+.send-btn {
+    transition: all 0.4s ease;
+}
+
+.send-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(112, 8, 231, 0.35);
 }
