@@ -49,6 +49,12 @@ header h5 {
     -webkit-text-fill-color: transparent;
 }
 
+header h5.testimonial-title {
+    background: none;
+    -webkit-text-fill-color: white;
+    color: white;
+}
+
 header p {
     font-size: clamp(16px, 2.5vw, 20px);
     padding: 0 16px;
