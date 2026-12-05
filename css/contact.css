@@ -1,0 +1,19 @@
+.card {
+    border: 2px solid #f3f4f6;
+    transition: all 0.6s ease;
+}
+
+.card:hover {
+    border-color: #3176ff;
+    cursor: pointer;
+    transform: translateY(-12px);
+}
+.card:hover h5{
+    color: #014fec;
+}
+.card div{
+    transition: all 0.4s ease;
+}
+.card:hover div{
+    transform: scale(1.1);
+}
