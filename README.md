@@ -6,7 +6,7 @@ EliteHomes features a clean interface, property listing cards, real estate servi
 
 ##  Live Demo
 
-[View Live Website](YOUR_VERCEL_URL)
+[View Live Website](https://elite-homes-three.vercel.app/)
 
 ##  Overview
 
@@ -52,7 +52,7 @@ This project was built to practice and improve frontend development skills, focu
 - Creating consistent UI designs.
 - Improving user experience through CSS transitions and animations.
 
-## 👨 Author
+##  Author
 
 **Muhammed Elsayed**
 
