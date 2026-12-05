@@ -25,7 +25,6 @@
     border-bottom: 2px solid var(--primary-color);
 }
 
-/* Service Icons */
 .service-icon {
     min-width: 45px;
     height: 45px;
@@ -38,7 +37,6 @@
     font-size: 18px;
 }
 
-/* Buying Image */
 .buying-image img {
     height: 380px;
     object-fit: cover;
@@ -51,12 +49,18 @@
     padding: 22px;
 }
 
+.success-card2 {
+    position: absolute;
+    bottom: -25px;
+    right: -30px;
+    padding: 22px;
+}
+
 .success-card h3 {
     color: var(--primary-color);
     font-size: 28px;
 }
 
-/* Responsive */
 @media (max-width: 991.98px) {
     .services-tabs .nav-link {
         padding: 15px 18px;
