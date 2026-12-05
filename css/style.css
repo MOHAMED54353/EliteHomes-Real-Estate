@@ -126,3 +126,18 @@ header p {
         display: none;
     }
 }
+
+@media (max-width: 768px) {
+    .carousel {
+        padding: 0 0 60px;
+    }
+
+    .carousel-item .row {
+        padding: 0px 25px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        display: none;
+    }
+}
