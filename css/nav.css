@@ -66,13 +66,13 @@
 .los-angles {
     background:
         linear-gradient(rgba(107, 38, 145, 0.5), rgba(72, 29, 96, 0.5)),
-        url(/imgs/dropdown/new-york.jpg) center/cover no-repeat;
+        url(/imgs/dropdown/losangles.jpg) center/cover no-repeat;
 }
 
 .miami {
     background:
         linear-gradient(rgba(107, 38, 145, 0.5), rgba(72, 29, 96, 0.5)),
-        url(/imgs/dropdown/new-york.jpg) center/cover no-repeat;
+        url(/imgs/dropdown/miami.jpg) center/cover no-repeat;
 }
 
 @media (max-width: 991.98px) {
