@@ -1,17 +1,19 @@
 html {
     scroll-behavior: smooth;
 }
-::selection{
+
+::selection {
     background-color: var(--primary-color);
     color: white;
 }
+
 body {
     font-family: Arial, sans-serif;
     color: var(--third-color);
     overflow-x: hidden;
 }
 
-header span {
+.header span {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -25,8 +27,8 @@ header span {
     position: relative;
 }
 
-header span::before,
-header span::after {
+.header span::before,
+.header span::after {
     content: "";
     position: absolute;
     top: 50%;
@@ -34,19 +36,19 @@ header span::after {
     height: 2px;
 }
 
-header span::before {
+.header span::before {
     right: 100%;
     margin-right: 12px;
     background: linear-gradient(to right, transparent, var(--primary-color));
 }
 
-header span::after {
+.header span::after {
     left: 100%;
     margin-left: 12px;
     background: linear-gradient(to left, transparent, var(--primary-color));
 }
 
-header h5 {
+.header h5 {
     font-size: clamp(30px, 6vw, 48px);
     font-weight: 900;
     line-height: 1.1;
@@ -56,13 +58,13 @@ header h5 {
     -webkit-text-fill-color: transparent;
 }
 
-header h5.testimonial-title {
+.header h5.testimonial-title {
     background: none;
     -webkit-text-fill-color: white;
     color: white;
 }
 
-header p {
+.header p {
     font-size: clamp(16px, 2.5vw, 20px);
     padding: 0 16px;
 }
@@ -123,13 +125,13 @@ header p {
 }
 
 @media (max-width: 768px) {
-    header span {
+    .header span {
         font-size: 11px;
         padding: 6px 14px;
     }
 
-    header span::before,
-    header span::after {
+    .header span::before,
+    .header span::after {
         display: none;
     }
 }
