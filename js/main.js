@@ -13,7 +13,6 @@ async function loadSections() {
   for (const [id, file] of sections) {
     const response = await fetch(file);
     const html = await response.text();
-
     document.getElementById(id).innerHTML = html;
   }
 }
