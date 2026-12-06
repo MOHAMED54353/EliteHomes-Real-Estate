@@ -1,4 +1,5 @@
 const sections = [
+  ["header", "sections/navbar.html"],
   ["hero-content", "sections/hero.html"],
   ["service-section", "sections/service.html"],
   ["properties-section", "sections/properties.html"],
