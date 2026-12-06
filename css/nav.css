@@ -54,7 +54,13 @@
     width: 100%;
     max-width: 250px;
     height: 80px;
+    cursor: pointer;
     color: white;
+    transition: all 0.4 ease;
+}
+
+.location:hover {
+    transform: scale(1.2);
 }
 
 .new-york {
@@ -73,6 +79,38 @@
     background:
         linear-gradient(rgba(107, 38, 145, 0.5), rgba(72, 29, 96, 0.5)),
         url(/imgs/dropdown/miami.jpg) center/cover no-repeat;
+}
+
+.dropdown-menu span.text-secondary,
+.dropdown-menu .d-flex:has(> img) {
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.dropdown-menu span.text-secondary:hover {
+    color: var(--primary-color) !important;
+    transform: translateX(10px);
+}
+
+.dropdown-menu .d-flex:has(> img):hover {
+    transform: translateX(10px);
+}
+
+.dropdown-menu .d-flex:has(> img):hover h4 {
+    color: var(--primary-color);
+}
+
+.dropdown-menu .card {
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.dropdown-menu .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+.dropdown-menu .card:hover h5 {
+    color: var(--primary-color);
 }
 
 @media (max-width: 991.98px) {
