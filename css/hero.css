@@ -44,12 +44,12 @@
 }
 
 .btn-tour {
-    background-color: #EDE9FE;
-    color: var(--primary-color);
+    transition: all .4s ease;
 }
 
 .btn-tour:hover {
-    background-color: #dad3ff;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(72, 0, 255, 0.451);
 }
 
 @media (max-width: 991px) {
