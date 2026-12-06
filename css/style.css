@@ -1,12 +1,10 @@
 html {
     scroll-behavior: smooth;
 }
-
-::selection {
+::selection{
     background-color: var(--primary-color);
     color: white;
 }
-
 body {
     font-family: Arial, sans-serif;
     color: var(--third-color);
