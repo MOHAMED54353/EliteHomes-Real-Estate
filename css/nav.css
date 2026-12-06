@@ -132,6 +132,8 @@
         width: 100%;
         background-color: #fff;
         padding: 20px 30px;
+        overflow-y: auto;
+        max-height: calc(100vh - 80px);
         z-index: 100;
     }
 }
