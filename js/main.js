@@ -1,11 +1,12 @@
 const sections = [
-  ["header", "sections/navbar.html"],
+  ["header", "components/navbar.html"],
   ["hero-content", "sections/hero.html"],
-  ["service-section", "sections/service.html"],
   ["properties-section", "sections/properties.html"],
+  ["service-section", "sections/service.html"],
   ["testimonials", "sections/testimonials.html"],
   ["faq", "sections/faq.html"],
   ["contact", "sections/contact.html"],
+  ["footer", "components/footer.html"],
 ];
 
 async function loadSections() {
