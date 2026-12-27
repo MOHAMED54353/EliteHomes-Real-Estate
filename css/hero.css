@@ -30,6 +30,23 @@
     opacity: 1;
 }
 
+.form-control,
+.form-select {
+    border: 1px solid #d1d5db;
+    border-radius: 14px;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border: 1px solid #8E51FF;
+    outline: none;
+    box-shadow:
+        0 0 0 2px #fff,
+        0 0 0 4px #8E51FF,
+        0 6px 12px rgba(139, 92, 246, 0.2);
+}
+
 .property-card,
 .property-card .card-img {
     transition: all 0.3s ease;
