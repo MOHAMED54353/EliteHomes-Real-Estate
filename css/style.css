@@ -107,6 +107,10 @@ body {
     opacity: 1;
 }
 
+.carousel-indicators [data-bs-target]:hover {
+    opacity: 1;
+}
+
 .footer-social {
     width: 45px;
     height: 45px;
