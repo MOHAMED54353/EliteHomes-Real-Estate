@@ -10,7 +10,8 @@ html {
 body {
     font-family: Arial, sans-serif;
     color: var(--third-color);
-    overflow-x: hidden;
+    overflow-x: clip;
+    position: relative;
 }
 
 .header span {

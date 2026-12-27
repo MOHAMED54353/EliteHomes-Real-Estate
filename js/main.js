@@ -15,6 +15,7 @@ async function loadSections() {
     const html = await response.text();
     document.getElementById(id).innerHTML = html;
   }
+  new bootstrap.ScrollSpy(document.body, { target: "#nav" });
 }
 
 loadSections();
