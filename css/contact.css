@@ -39,6 +39,11 @@
     color: #99a1af;
 }
 
+textarea {
+    height: 145px;
+    resize: none;
+}
+
 textarea.form-control::placeholder {
     color: #99a1af;
 }
